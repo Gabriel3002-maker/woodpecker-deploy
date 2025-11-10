@@ -9,12 +9,12 @@ services:
       - woodpecker-server-data:/var/lib/woodpecker/
     environment:
       - WOODPECKER_OPEN=true
-      - WOODPECKER_HOST=
+      - WOODPECKER_HOST=HOST_IP
       - WOODPECKER_GITHUB=true
-      - WOODPECKER_GITHUB_CLIENT=
-      - WOODPECKER_GITHUB_SECRET=
-      - WOODPECKER_AGENT_SECRET=
-      - WOODPECKER_ADMIN=
+      - WOODPECKER_GITHUB_CLIENT=GITHUB_CLIENT
+      - WOODPECKER_GITHUB_SECRET=GITHUB_SECRET
+      - WOODPECKER_AGENT_SECRET=test
+      - WOODPECKER_ADMIN=NAME_GITHUB
 
   woodpecker-agent:
     image: woodpeckerci/woodpecker-agent:v3
